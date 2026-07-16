@@ -1,9 +1,14 @@
 # ABRBench Dataset
 
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20WCNC%202026-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11555332/)
+[![SABR](https://img.shields.io/badge/Method-SABR-7B1FA2)](https://github.com/luopeng69131/SABR)
+[![ABR](https://img.shields.io/badge/Task-Adaptive%20Bitrate-1565C0)](https://github.com/luopeng69131/ABRBench)
+
 [📖 中文版 README](./README_CN.md)
 
-ABRBench is a benchmark dataset specifically designed for **Adaptive Bitrate (ABR)** research. It covers **multiple trace sets** and aims to evaluate models’ generalization ability under **wide-range network conditions** and **unseen / out-of-distribution (OOD) scenarios**.  
-The dataset has been **reorganized and resplit**, making it easier for researchers to systematically validate the stability and robustness of ABR algorithms in complex environments.
+**ABRBench** is a benchmark dataset for **Adaptive Bitrate (ABR)** research. It reorganizes multiple public network trace collections into two evaluation suites, **ABRBench-3G** and **ABRBench-4G+**, with train/test splits and out-of-distribution (OOD) trace sets.
+
+ABRBench is used by **[SABR](https://github.com/luopeng69131/SABR)** to evaluate ABR policy stability, generalization, and robustness across wide-range and unseen network conditions. The related paper is available from IEEE Xplore: **[SABR: A Stable Adaptive Bitrate Framework Using Behavior Cloning Pretraining and Reinforcement Learning Fine-Tuning](https://ieeexplore.ieee.org/abstract/document/11555332/)**.
 
 
 
@@ -94,4 +99,19 @@ ABRBench/
         │   └── test/
         ├── Ghent/        # OOD set (raw traces only, no split)
         └── Lab/          # OOD set (raw traces only, no split)
+```
+
+## Citation
+
+If ABRBench or SABR is useful for your research, please cite:
+
+```bibtex
+@inproceedings{luo2025sabr,
+  title={Sabr: A stable adaptive bitrate framework using behavior cloning pretraining and reinforcement learning fine-tuning},
+  author={Luo, Pengcheng and Zhao, Yunyang and Zhang, Bowen and Yang, Genke and Soong, Boon-Hee and Yuen, Chau},
+  booktitle={2026 IEEE Wireless Communications and Networking Conference (WCNC)},
+  pages={1--6},
+  year={2026},
+  organization={IEEE}
+}
 ```

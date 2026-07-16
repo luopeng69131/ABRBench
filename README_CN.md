@@ -1,7 +1,12 @@
 # ABRBench 数据集
 
-ABRBench 是一个专门面向 **自适应码率 (Adaptive Bitrate, ABR)** 研究的基准数据集，涵盖了 **多种 trace set**，旨在评估模型在 **宽分布网络环境 (wide-range)** 和 **未见分布 (unseen / OOD)** 下的泛化性能。  
-该数据集在组织和划分上经过重新整理与拆分，使得研究者能够更系统地验证 ABR 算法在复杂环境中的稳定性与鲁棒性。
+[![Paper](https://img.shields.io/badge/Paper-IEEE%20WCNC%202026-00629B?logo=ieee&logoColor=white)](https://ieeexplore.ieee.org/abstract/document/11555332/)
+[![SABR](https://img.shields.io/badge/Method-SABR-7B1FA2)](https://github.com/luopeng69131/SABR)
+[![ABR](https://img.shields.io/badge/Task-Adaptive%20Bitrate-1565C0)](https://github.com/luopeng69131/ABRBench)
+
+**ABRBench** 是一个面向 **自适应码率 (Adaptive Bitrate, ABR)** 研究的基准数据集。它将多个公开网络 trace 集合重新组织为 **ABRBench-3G** 和 **ABRBench-4G+** 两个评测套件，并提供 train/test 划分和分布外 (out-of-distribution, OOD) trace 集。
+
+ABRBench 被 **[SABR](https://github.com/luopeng69131/SABR)** 用于评估 ABR 策略在宽分布和未见网络条件下的稳定性、泛化能力和鲁棒性。相关论文链接：**[SABR: A Stable Adaptive Bitrate Framework Using Behavior Cloning Pretraining and Reinforcement Learning Fine-Tuning](https://ieeexplore.ieee.org/abstract/document/11555332/)**。
 
 
 <!-- --- -->
@@ -97,5 +102,18 @@ ABRBench/
         └── Lab/          # OOD 数据集 (仅包含 trace，无 train/test 划分)
 ```
 
+## 引用
 
+如果 ABRBench 或 SABR 对你的研究有帮助，请引用：
+
+```bibtex
+@inproceedings{luo2025sabr,
+  title={Sabr: A stable adaptive bitrate framework using behavior cloning pretraining and reinforcement learning fine-tuning},
+  author={Luo, Pengcheng and Zhao, Yunyang and Zhang, Bowen and Yang, Genke and Soong, Boon-Hee and Yuen, Chau},
+  booktitle={2026 IEEE Wireless Communications and Networking Conference (WCNC)},
+  pages={1--6},
+  year={2026},
+  organization={IEEE}
+}
+```
 
